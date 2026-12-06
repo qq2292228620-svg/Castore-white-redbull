@@ -1,8 +1,11 @@
 name: Castore XL Stock Monitor
 
+# 2026-12-06 按用户要求停止定时监控：schedule 触发器已关闭，
+# 只保留手动触发，不会再有自动检测和 Bark 推送。
+# 恢复每 15 分钟检测时，把下面两行的注释去掉即可。
 on:
-  schedule:
-    - cron: '7,22,37,52 * * * *'
+  # schedule:
+  #   - cron: '7,22,37,52 * * * *'
 
   workflow_dispatch:
     inputs:
